@@ -12,3 +12,8 @@ Example `configure` command line:
 	--disable-shared --enable-static
 ```
 Please put CoreAudioToolbox.dll at 3rdparty/qaac/lib/ before running `make`.
+
+## `custom-patches-for-lsmashsource`
+This branch is forked from https://github.com/HolyWu/FFmpeg/, which should be used to build https://github.com/HolyWu/L-SMASH-Works.
+
+(I have another branch `lsmas`, which includes patches I found to be included in the official lsmas build, but they are obviously incomplete, and you should use HolyWu's `custom-patches-for-lsmashsource` instead.)
